@@ -1,0 +1,20 @@
+# GitHub Actions Structure Reference
+# Copy this and modify as needed
+
+name: Workflow Name
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  job-name:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Step 1
+        uses: actions/checkout@v4
+      
+      - name: Step 2
+        run: echo "Your command here"
